@@ -1,0 +1,116 @@
+/* About Section Styles */
+.about {
+  padding: 5rem 2rem;
+  background: white;
+}
+
+.about .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #1a3a5c;
+}
+
+.about-content {
+  margin-bottom: 3rem;
+}
+
+.about-text {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+  border-left: 5px solid #2d5a8c;
+}
+
+.about-text h3 {
+  color: #2d5a8c;
+  font-size: 1.8rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.founder-title {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #2d5a8c;
+}
+
+.founder-info {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 5px;
+  border: 2px solid #2d5a8c;
+  margin-top: 1rem;
+}
+
+.founder-info h4 {
+  color: #1a3a5c;
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+.founder-info p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.vision-box {
+  background: linear-gradient(135deg, #1a3a5c 0%, #2d5a8c 100%);
+  color: white;
+  padding: 2.5rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.vision-box h3 {
+  font-size: 1.8rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.vision-box p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .about {
+    padding: 3rem 1rem;
+  }
+
+  .about h2 {
+    font-size: 2rem;
+  }
+
+  .about-text h3,
+  .founder-title {
+    font-size: 1.5rem;
+  }
+
+  .about-text {
+    padding: 1.5rem;
+  }
+
+  .vision-box {
+    padding: 1.5rem;
+  }
+
+  .vision-box h3 {
+    font-size: 1.5rem;
+  }
+}
