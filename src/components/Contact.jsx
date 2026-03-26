@@ -7,7 +7,7 @@ emailjs.init('YOUR_EMAILJS_PUBLIC_KEY');
 
 const EMAILJS_SERVICE_ID = 'YOUR_SERVICE_ID';
 const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
-const WHATSAPP_NUMBER = '+919545544796'; // Your WhatsApp number
+const WHATSAPP_NUMBER = '+917499667341'; // Your WhatsApp number
 
 export default function Contact() {
   const [formData, setFormData] = useState({
